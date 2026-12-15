@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Habit Tracker</string>
+    <string name="widget_name">Habit Tracker - Progrès du jour</string>
+    <string name="widget_description">Suivez vos habitudes du jour, votre série et ouvrez l\'application en un geste.</string>
+</resources>
